@@ -11,6 +11,7 @@ using System.Windows.Shapes;
 using System.Net.Http;
 using System.Text.Json;
 using System.Threading.Tasks;
+using GlareConToolBar.Models;
 
 namespace GlareConToolBar
 {
@@ -41,8 +42,6 @@ namespace GlareConToolBar
 				{
 					MessageBox.Show($"Error: {response.StatusCode}");
 				}
-
-
 			}
 			catch (Exception ex)
 			{
